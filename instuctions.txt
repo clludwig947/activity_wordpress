@@ -1,0 +1,13 @@
+Create a new repository on GitHub named activity_wordpress. Then, clone the repository into your local AMPPS www directory through Visual Studio Code. 
+
+Login to your local WordPress installation and explore the main dashboard panel. Click through each of the following areas and briefly review what it allows you to do: Posts, Media, Pages, Comments, Appearance, Plugins, Users, Tools, and Settings.
+
+Create a new webpage and add the following elements to it:
+
+A heading 1 with the text “Exploring the WordPress Dashboard”
+A paragraph with your first and last name
+A paragraph with the current date
+A table with the columns Section and Purpose
+In the table, list each of the nine WordPress dashboard areas above and briefly describe what each one does.
+
+Your submission must contain the link to your GitHub repository as a text entry. 
